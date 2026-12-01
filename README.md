@@ -5,11 +5,13 @@ Write the script, run one command, and get a finished video with voice-over,
 music, captions and animation. Everything runs on your own computer: no
 recording booth, no editing software, no subscriptions, no accounts.
 
-[![Watch the sample film](showcase/preview.gif)](showcase/learning-that-lasts.mp4)
+[![A silent preview of the sample film](showcase/preview.gif)](showcase/learning-that-lasts.mp4?raw=true)
 
-> **Watch the sample:** [`showcase/learning-that-lasts.mp4`](showcase/learning-that-lasts.mp4) (73 seconds, with sound).
-> Every part of it (the narrator, the two characters' voices, the music, the
-> captions and the animation) was produced by this toolkit from
+> **Watch the full sample with sound:**
+> [download `learning-that-lasts.mp4`](showcase/learning-that-lasts.mp4?raw=true) (73 seconds, 12 MB).
+> The preview above is a short silent extract. Every part of the film (the
+> narrator, the two characters' voices, the music, the captions and the
+> animation) was produced by this toolkit from
 > [one script file](src/film/script.json).
 
 | | | |
