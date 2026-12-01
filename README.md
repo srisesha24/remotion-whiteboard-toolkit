@@ -5,10 +5,10 @@ Write the script, run one command, and get a finished video with voice-over,
 music, captions and animation. Everything runs on your own computer: no
 recording booth, no editing software, no subscriptions, no accounts.
 
-[![A silent preview of the sample film](showcase/preview.gif)](showcase/learning-that-lasts.mp4?raw=true)
+[![A silent preview of the sample film](showcase/preview.gif)](https://srisesha24.github.io/remotion-whiteboard-toolkit/showcase/)
 
-> **Watch the full sample with sound:**
-> [download `learning-that-lasts.mp4`](showcase/learning-that-lasts.mp4?raw=true) (73 seconds, 12 MB).
+> **[Watch the full sample film with sound and captions](https://srisesha24.github.io/remotion-whiteboard-toolkit/showcase/)**
+> (73 seconds), or [download it](showcase/learning-that-lasts.mp4?raw=true) (12 MB).
 > The preview above is a short silent extract. Every part of the film (the
 > narrator, the two characters' voices, the music, the captions and the
 > animation) was produced by this toolkit from
@@ -202,7 +202,7 @@ flowchart LR
 | `src/lib/` | The whiteboard drawing tools and the icon library |
 | `scripts/` | The tools behind each command |
 | `out/` | Where your rendered videos and captions appear |
-| `showcase/` | The finished sample film, its captions and still frames |
+| `showcase/` | The finished sample film, its captions, still frames and the page that plays it online |
 
 ---
 

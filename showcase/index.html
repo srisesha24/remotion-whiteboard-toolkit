@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Learning that lasts · sample film</title>
+    <meta name="description" content="A 73-second explainer film made from one text file: voice-over, music, captions and animation." />
+    <style>
+      :root {
+        --night: #0f0b26;
+        --plum: #1d1442;
+        --dusk: #35206e;
+        --cream: #fff5e4;
+        --amber: #ffc566;
+        --mint: #6fe7c4;
+        --rose: #ff9db5;
+        --sky: #9cc2ff;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        line-height: 1.55;
+        color: var(--cream);
+        background: radial-gradient(ellipse 90% 60% at 50% 0%, var(--dusk) 0%, var(--plum) 45%, var(--night) 100%) fixed;
+      }
+      main {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 56px 24px 72px;
+      }
+      .label {
+        margin: 0;
+        font-size: 0.82rem;
+        font-weight: 600;
+        letter-spacing: 0.22em;
+        text-transform: uppercase;
+        color: var(--sky);
+      }
+      h1 {
+        margin: 8px 0 12px;
+        font-size: clamp(2.2rem, 6vw, 3.6rem);
+        line-height: 1.08;
+        letter-spacing: -0.015em;
+        text-wrap: balance;
+      }
+      h1 em {
+        font-style: normal;
+        color: var(--amber);
+      }
+      .lede {
+        max-width: 62ch;
+        margin: 0 0 28px;
+        font-size: 1.12rem;
+        color: rgba(255, 245, 228, 0.86);
+      }
+      video {
+        display: block;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        border-radius: 18px;
+        border: 1.5px solid rgba(255, 245, 228, 0.22);
+        background: #090716;
+        box-shadow: 0 30px 80px rgba(9, 7, 22, 0.6);
+      }
+      .hint {
+        margin: 12px 2px 0;
+        font-size: 0.95rem;
+        color: rgba(255, 245, 228, 0.7);
+      }
+      h2 {
+        margin: 48px 0 14px;
+        font-size: 1.45rem;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+      .grid li {
+        padding: 18px 20px;
+        border-radius: 16px;
+        border: 1.5px solid rgba(255, 245, 228, 0.16);
+        background: rgba(255, 255, 255, 0.05);
+      }
+      .grid strong {
+        display: block;
+        margin-bottom: 4px;
+      }
+      .grid li:nth-child(1) strong {
+        color: var(--mint);
+      }
+      .grid li:nth-child(2) strong {
+        color: var(--amber);
+      }
+      .grid li:nth-child(3) strong {
+        color: var(--rose);
+      }
+      .grid li:nth-child(4) strong {
+        color: var(--sky);
+      }
+      .grid span {
+        font-size: 0.97rem;
+        color: rgba(255, 245, 228, 0.8);
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 28px;
+      }
+      a.button {
+        display: inline-block;
+        padding: 12px 22px;
+        border-radius: 999px;
+        font-weight: 700;
+        text-decoration: none;
+        color: var(--night);
+        background: var(--amber);
+      }
+      a.button.quiet {
+        color: var(--cream);
+        background: transparent;
+        border: 1.5px solid rgba(255, 245, 228, 0.4);
+      }
+      a.button:hover {
+        filter: brightness(1.08);
+      }
+      a:focus-visible,
+      video:focus-visible {
+        outline: 3px solid var(--sky);
+        outline-offset: 3px;
+      }
+      .starter {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+        gap: 24px;
+        align-items: center;
+      }
+      .starter p {
+        margin: 0;
+        color: rgba(255, 245, 228, 0.86);
+      }
+      footer {
+        margin-top: 56px;
+        font-size: 0.9rem;
+        color: rgba(255, 245, 228, 0.6);
+      }
+      footer a {
+        color: var(--sky);
+      }
+      @media (max-width: 720px) {
+        main {
+          padding-top: 36px;
+        }
+        .starter {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="label">Sample film · 73 seconds</p>
+      <h1>Learning that <em>lasts</em></h1>
+      <p class="lede">
+        A short explainer about how memory works. Everything you see and hear was produced from one text file:
+        the narrator, both characters' voices, the music, the captions and the animation.
+      </p>
+
+      <video controls preload="metadata" poster="frame-1-title.jpg">
+        <source src="learning-that-lasts.mp4" type="video/mp4" />
+        <track kind="captions" srclang="en" label="English" src="learning-that-lasts.vtt" default />
+        Your browser cannot play this video.
+        <a href="learning-that-lasts.mp4">Download the film</a> instead.
+      </video>
+      <p class="hint">Captions are on. Use the CC button in the player to turn them off.</p>
+
+      <h2>What was made by the toolkit</h2>
+      <ul class="grid">
+        <li><strong>Voice-over</strong><span>Three voices, recorded on a laptop with no microphone and no internet.</span></li>
+        <li><strong>Music and sound</strong><span>Composed by code to fit the film, and lowered under each spoken line.</span></li>
+        <li><strong>Captions</strong><span>Written from the same script, so they always match the voice.</span></li>
+        <li><strong>Animation</strong><span>Every scene is drawn from shapes and text, timed to the recorded voice.</span></li>
+      </ul>
+
+      <div class="actions">
+        <a class="button" href="https://github.com/srisesha24/remotion-whiteboard-toolkit#quick-start">Make your own</a>
+        <a class="button quiet" href="https://github.com/srisesha24/remotion-whiteboard-toolkit/blob/main/src/film/script.json">Read the script</a>
+        <a class="button quiet" href="learning-that-lasts.mp4" download>Download the film</a>
+      </div>
+
+      <h2>The starter video</h2>
+      <div class="starter">
+        <p>
+          The toolkit also includes a simpler whiteboard style. This three-line starter is the first thing to edit:
+          change the words in one small file, run one command, and it is rebuilt with a new voice and new captions.
+        </p>
+        <video controls preload="metadata">
+          <source src="starter.mp4" type="video/mp4" />
+          <a href="starter.mp4">Download the starter video</a>
+        </video>
+      </div>
+
+      <footer>
+        Part of the
+        <a href="https://github.com/srisesha24/remotion-whiteboard-toolkit">Explainer Video Toolkit</a>. Free to use
+        under the MIT licence.
+      </footer>
+    </main>
+  </body>
+</html>
