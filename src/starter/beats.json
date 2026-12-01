@@ -1,0 +1,9 @@
+{
+  "fps": 30,
+  "beatFrames": 80,
+  "beats": [
+    { "id": "beat-0", "caption": "Got an idea?", "icon": "idea" },
+    { "id": "beat-1", "caption": "Sketch it out.", "icon": "sketch" },
+    { "id": "beat-2", "caption": "Bring it to life.", "icon": "build" }
+  ]
+}

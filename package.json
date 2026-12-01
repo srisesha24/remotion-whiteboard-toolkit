@@ -1,0 +1,43 @@
+{
+  "name": "remotion-whiteboard-toolkit",
+  "version": "1.0.0",
+  "description": "Make narrated explainer videos from a text file: offline voice-over, music, captions and animation, built with Remotion.",
+  "license": "MIT",
+  "private": true,
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "start": "node scripts/setup-check.mjs && remotion studio",
+    "doctor": "node scripts/setup-check.mjs",
+    "film": "npm run film:voice && npm run film:music && npm run film:captions && npm run film:render && npm run film:check",
+    "film:sound": "npm run film:voice && npm run film:music && npm run film:captions",
+    "film:voice": "node scripts/film-voice.mjs",
+    "film:music": "node scripts/film-music.mjs",
+    "film:captions": "node scripts/film-captions.mjs",
+    "film:render": "node scripts/setup-check.mjs && remotion render Film out/learning-that-lasts.mp4 --crf=23",
+    "film:check": "node scripts/film-check.mjs",
+    "starter": "npm run starter:voice && npm run starter:captions && npm run starter:render",
+    "starter:voice": "node scripts/starter-voice.mjs",
+    "starter:captions": "node scripts/starter-captions.mjs",
+    "starter:render": "remotion render Starter out/starter.mp4",
+    "icons": "node scripts/make-icons.mjs",
+    "try-line": "node scripts/try-line.mjs",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.510",
+    "@remotion/google-fonts": "4.0.510",
+    "@tabler/icons": "^3.46.0",
+    "kokoro-js": "^1.2.1",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.510",
+    "zod": "4.4.3"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.7",
+    "@types/web": "0.0.166",
+    "typescript": "5.9.3"
+  }
+}

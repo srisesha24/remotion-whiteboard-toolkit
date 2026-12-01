@@ -1,0 +1,130 @@
+{
+  "title": "Learning that lasts",
+  "fps": 30,
+  "titleCardSeconds": 3.4,
+  "defaults": {
+    "lead": 0.5,
+    "gap": 0.55,
+    "tail": 0.6
+  },
+  "cast": {
+    "narrator": { "voice": "af_heart", "speed": 0.92 },
+    "coach": { "voice": "af_bella", "speed": 0.95, "label": "Coach" },
+    "learner": { "voice": "am_michael", "speed": 0.95, "label": "Learner" }
+  },
+  "scenes": [
+    {
+      "id": "s1",
+      "title": "The forgetting curve",
+      "beats": [
+        {
+          "id": "s1-vo1",
+          "speaker": "narrator",
+          "text": "You finish a great course on Monday. By Friday, most of it has slipped away."
+        },
+        {
+          "id": "s1-vo2",
+          "speaker": "narrator",
+          "text": "That drop has a name. It's called the forgetting curve. And three small habits can bend it."
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Three small habits",
+      "tail": 1.0,
+      "beats": [
+        {
+          "id": "s2-vo1",
+          "speaker": "narrator",
+          "text": "Space it out. Pull it back. Mix it up."
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Space it out",
+      "beats": [
+        {
+          "id": "s3-vo1",
+          "speaker": "narrator",
+          "text": "First, space it out. Short sessions, spread over days, beat one long cram."
+        },
+        {
+          "id": "s3-lrn1",
+          "speaker": "learner",
+          "text": "I'll just study it all tonight."
+        },
+        {
+          "id": "s3-coa1",
+          "speaker": "coach",
+          "text": "Try twenty minutes now, and twenty more on Thursday."
+        },
+        {
+          "id": "s3-why",
+          "speaker": "narrator",
+          "text": "Each time you come back, the memory fades more slowly."
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Pull it back",
+      "beats": [
+        {
+          "id": "s4-vo1",
+          "speaker": "narrator",
+          "text": "Next, pull it back. Close your notes, and try to recall what you learned."
+        },
+        {
+          "id": "s4-coa1",
+          "speaker": "coach",
+          "text": "Before you peek, what do you remember?"
+        },
+        {
+          "id": "s4-lrn1",
+          "speaker": "learner",
+          "text": "Space it out, and pull it back!"
+        },
+        {
+          "id": "s4-why",
+          "speaker": "narrator",
+          "text": "Recalling a memory strengthens it far more than reading it again."
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Mix it up",
+      "beats": [
+        {
+          "id": "s5-vo1",
+          "speaker": "narrator",
+          "text": "Then, mix it up. Shuffle related topics together, instead of drilling one at a time."
+        },
+        {
+          "id": "s5-why",
+          "speaker": "narrator",
+          "text": "Mixing feels harder. That effort is what makes it stick."
+        }
+      ]
+    },
+    {
+      "id": "s6",
+      "title": "Learning that lasts",
+      "tail": 3.2,
+      "beats": [
+        {
+          "id": "s6-vo1",
+          "speaker": "narrator",
+          "text": "Space it out. Pull it back. Mix it up."
+        },
+        {
+          "id": "s6-vo2",
+          "speaker": "narrator",
+          "text": "Three small habits, and learning that lasts."
+        }
+      ]
+    }
+  ]
+}

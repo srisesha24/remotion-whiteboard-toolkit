@@ -1,0 +1,20 @@
+# Installed packages (re-created by "npm install")
+node_modules
+
+# Everything you render lands here
+out
+
+# The film's music is composed by code in a few seconds, so it is not stored.
+# (The recorded voice IS stored, so the film plays straight after download.)
+public/audio/film/music.wav
+public/audio/film/sfx.wav
+
+# Your own music track, if you add one, stays on your computer.
+public/audio/film/my-music.*
+public/audio/film/soundtrack.json
+
+# Computer clutter
+.DS_Store
+Thumbs.db
+.env
+*.log
